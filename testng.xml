@@ -1,0 +1,23 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+
+<suite name = "TestSuits" verbose ="1" parallel="classes" thread-count="3">
+<groups>
+    <run>
+        <include name="smoke"/>
+    </run>
+
+</groups>
+
+    <test name=" RegressionTests" >
+
+        <classes>
+            <class name="tests.FWBuildDataDrivenTest"/>
+            <class name="tests.MoreUIValidationsTest"/>
+            <class name="tests.UIValidationContinuedTest"/>
+
+        </classes>
+
+
+    </test>
+
+</suite>

@@ -1,0 +1,15 @@
+[
+  {
+    "titlePrefix": "Tech Conference",
+    "description": "Annual technology conference for developers",
+    "category" : "Concert",
+    "city": "Lucknow",
+    "venue": "HICC Conversion Center",
+    "dataTime": "2027-06-15T10:00",
+    "price": "1500",
+    "totalSeats": "100",
+    "fullName": "Ashish Gupta",
+    "email": "testqa@mailinator.com",
+    "phone": "9876543210"
+  }
+]
